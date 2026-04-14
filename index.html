@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="photo">
+
+    </div>
+    <div class="conteiner" >
+        <div class="todo">
+           <h1>todo</h1>
+            <button id="mode">
+                <img id="icon" src="img/icon-sun.svg">
+            </button>
+        </div>
+        <div class="input" id="inputContainer">
+            <input type="checkbox" name="checkbox" id="createNewTodo">
+            <label for="createNewTodo">create a new todo</label>
+        </div>
+        <div class="input-container" id="input">
+            <div class="item" >
+            <label for="jog">
+            <input type="checkbox" name="name" id="jog">
+            jog around the park 3x</label>
+            </div>
+            <hr class="hr">
+            <div class="item">
+            <label for="meditation">
+            <input type="checkbox" name="checkbox" id="meditation">
+            10 minutes meditation</label>
+            </div>
+            <hr class="hr">
+            <div class="item">
+            <label for="read" >
+            <input type="checkbox" name="checkbox" id="read">
+            Erad for 1 hour</label>
+            </div>
+            <hr class="hr"> 
+            <div class="item">
+            <label for="groceries" >
+            <input type="checkbox" name="checkbox" id="groceries">
+            Pick up froceries</label> 
+            </div>
+            <hr class="hr">
+            <div class="item">
+            <label for="app">
+            <input type="checkbox" name="checkbox" id="app">
+            Complete Todo App on Frontend Mentor </label>
+           </div>
+            <hr class="hr">
+            <div class="instruction" id="instructions">
+                <h4>5 items left</h4>
+                <div class="all">
+                    <h3>All</h3>
+                    <h3>Active</h3>
+                    <h3>Completed</h3>
+                </div>
+                <h4>clear completed</h4>
+            </div>
+        </div>
+        <a href="$" class="drag" id="drag">Drag and drop to reorder list</a>
+    </div>
+    
+
+    <script src="index.js"></script>
+</body>
+</html>
